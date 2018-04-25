@@ -44,4 +44,4 @@ Demo by Maik
 
 ## Organisational
 
-Next Meeting: 03.05.2018 15:00 UTC --> 17:00 CEST --> 20:30 IST
+Next Meeting: 30.04.2018 15:00 UTC --> 17:00 CEST --> 20:30 IST
