@@ -34,11 +34,11 @@ To help the mentors, we do expect "daily code commits". The Student must submit 
 
 ## Background Project Idea
 
-Demo by Maik
+Demo and general ideas by Maik
 
 ## Planning of for GSoC Project
 
-
+Maik prepairs the rest of the issues on the [project page](https://github.com/orgs/plone/projects/2).
 
 
 
