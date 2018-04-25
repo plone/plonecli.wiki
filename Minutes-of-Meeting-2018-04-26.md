@@ -38,7 +38,7 @@ Demo and general ideas by Maik
 
 ## Planning of for GSoC Project
 
-Maik prepairs the rest of the issues on the [project page](https://github.com/orgs/plone/projects/2).
+Maik prepairs the rest of the issues on the [project page](https://github.com/orgs/plone/projects/2) until next meeting.
 
 
 
