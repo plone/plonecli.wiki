@@ -2,7 +2,7 @@ Wiki to keep track of project work for Google summer of code project "Command Li
 
 # Team
 
-* Studend: Kumar Akshay
+* Student: Kumar Akshay
 * Stakeholder: Maik Derstappen
 * Primary Mentor: Alexander Loechel
 * Mentor Team: Encolpe Degoute
