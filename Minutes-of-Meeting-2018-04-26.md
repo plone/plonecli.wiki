@@ -38,7 +38,9 @@ Demo and general ideas by Maik
 
 ## Planning of for GSoC Project
 
-Maik prepairs the rest of the issues on the [project page](https://github.com/orgs/plone/projects/2) until next meeting.
+* Maik prepairs the rest of the issues on the [project page](https://github.com/orgs/plone/projects/2) until next meeting.
+* Akshay plays with plonecli and bobtemplates.plone and mr.bob and dives into the details of technical components we build with the tools. Also tries to understand content types, behaviors, vocabularies, browser views and viewlets.
+
 
 
 
