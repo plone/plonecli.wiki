@@ -1,5 +1,5 @@
 Meeting started at: 16:05 CEST
-Meeting ended at: 17:00 CEST
+Meeting ended at: 17:05 CEST
 
 # Attendees
 
