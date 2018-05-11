@@ -1,7 +1,7 @@
 # Minutes of Meeting 2018-05-11
 
 Meeting started at: 17:00 CEST
-Meeting ended at: 16:55 CEST
+Meeting ended at: 17:30 CEST
 
 # Attendees
 
@@ -32,10 +32,18 @@ Maik and Akshay have worked on the project outline (https://github.com/orgs/plon
 
 All tickets should be solved by separate feature-branch pull requests.
 @encope and @loechel will review and give input.
-@MrTango will have the final word on approve and merge as the Stakeholder for both packages
+@MrTango will have the final word on approve and merge as he is the Stakeholder for both packages
 
 ## First Pull request
 
 https://github.com/plone/bobtemplates.plone/pull/284
 
 Discussion about the background of this task, template and process. Maik did explain those backgrounds.
+
+For all pushes to github please run tests for linting and packages test locally first:
+
+    $ tox -e lint-py27,py27-packagetests
+
+# Organisational
+
+Next Meeting is Wednesday 16.05.2018 15:00 UTC --> 17:00 CEST --> 20:30 IST
