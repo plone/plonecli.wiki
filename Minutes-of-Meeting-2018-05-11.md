@@ -28,7 +28,7 @@ Maik and Akshay have worked on the project outline (https://github.com/orgs/plon
 * https://github.com/plone/bobtemplates.plone/issues/280 (view sub-template)
 * https://github.com/plone/bobtemplates.plone/issues/130 (portlet)
 * https://github.com/plone/bobtemplates.plone/issues/282 (indexer sub-template)
-* https://github.com/plone/bobtemplates.plone/issues/44 (unti tests - test coverage)
+* https://github.com/plone/bobtemplates.plone/issues/44 (unit tests - test coverage)
 * https://github.com/plone/bobtemplates.plone/issues/285 (Docker)
 
 All tickets should be solved by separate feature-branch pull requests.
