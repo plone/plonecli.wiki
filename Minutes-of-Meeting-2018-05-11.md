@@ -29,6 +29,7 @@ Maik and Akshay have worked on the project outline (https://github.com/orgs/plon
 * https://github.com/plone/bobtemplates.plone/issues/130
 * https://github.com/plone/bobtemplates.plone/issues/282
 * https://github.com/plone/bobtemplates.plone/issues/44
+* https://github.com/plone/bobtemplates.plone/issues/285
 
 All tickets should be solved by separate feature-branch pull requests.
 @encope and @loechel will review and give input.
