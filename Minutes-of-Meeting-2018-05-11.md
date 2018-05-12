@@ -1,7 +1,7 @@
 # Minutes of Meeting 2018-05-11
 
-Meeting started at: 17:00 CEST
-Meeting ended at: 17:30 CEST
+* Meeting started at: 17:00 CEST
+* Meeting ended at: 17:30 CEST
 
 # Attendees
 
@@ -16,23 +16,25 @@ Meeting ended at: 17:30 CEST
 
 Maik and Akshay have worked on the project outline (https://github.com/orgs/plone/projects/2) and we all agree that this is the minimal project deliverable:
 
-* https://github.com/plone/bobtemplates.plone/issues/274
-* https://github.com/plone/bobtemplates.plone/issues/270
-* https://github.com/plone/bobtemplates.plone/issues/212
-* https://github.com/plone/bobtemplates.plone/issues/275
-* https://github.com/plone/plonecli/issues/21
-* https://github.com/plone/plonecli/issues/23
-* https://github.com/plone/plonecli/issues/22
-* https://github.com/plone/bobtemplates.plone/issues/45
-* https://github.com/plone/bobtemplates.plone/issues/281
-* https://github.com/plone/bobtemplates.plone/issues/280
-* https://github.com/plone/bobtemplates.plone/issues/130
-* https://github.com/plone/bobtemplates.plone/issues/282
-* https://github.com/plone/bobtemplates.plone/issues/44
-* https://github.com/plone/bobtemplates.plone/issues/285
+* https://github.com/plone/bobtemplates.plone/issues/274 (global allow == False)
+* https://github.com/plone/bobtemplates.plone/issues/270 (Conditional Test for content_type sub-template)
+* https://github.com/plone/bobtemplates.plone/issues/212 (mockup pattern development)
+* https://github.com/plone/bobtemplates.plone/issues/275 (behaviour sub-template)
+* https://github.com/plone/plonecli/issues/21 (version option)
+* https://github.com/plone/plonecli/issues/23 (buildout script for locales)
+* https://github.com/plone/plonecli/issues/22 (-t / -s option to test command)
+* https://github.com/plone/bobtemplates.plone/issues/45 (set user defaults)
+* https://github.com/plone/bobtemplates.plone/issues/281 (viewlet sub-template)
+* https://github.com/plone/bobtemplates.plone/issues/280 (view sub-template)
+* https://github.com/plone/bobtemplates.plone/issues/130 (portlet)
+* https://github.com/plone/bobtemplates.plone/issues/282 (indexer sub-template)
+* https://github.com/plone/bobtemplates.plone/issues/44 (unti tests - test coverage)
+* https://github.com/plone/bobtemplates.plone/issues/285 (Docker)
 
 All tickets should be solved by separate feature-branch pull requests.
+
 @encope and @loechel will review and give input.
+
 @MrTango will have the final word on approve and merge as he is the Stakeholder for both packages
 
 ## First Pull request
