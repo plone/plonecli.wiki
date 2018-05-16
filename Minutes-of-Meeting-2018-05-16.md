@@ -12,6 +12,8 @@
 
 # Topics
 
+
+
 # Organisational
 
-Next Meeting is Wednesday 16.05.2018 15:00 UTC --> 17:00 CEST --> 20:30 IST
+Next Meeting is Wednesday 23.05.2018 15:00 UTC --> 17:00 CEST --> 20:30 IST
