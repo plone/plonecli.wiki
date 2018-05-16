@@ -1,7 +1,7 @@
 # Minutes of Meeting 2018-05-16
 
 * Meeting started at: 17:00 CEST
-* Meeting ended at: 17:30 CEST
+* Meeting ended at: 18:00 CEST
 
 # Attendees
 
