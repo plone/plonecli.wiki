@@ -14,6 +14,7 @@ Wiki to keep track of project work for Google summer of code project "Command Li
 * Gitter channel: https://gitter.im/plone/plonecli
 * Central GSoC Slack channel: https://plone.slack.com/messages/GAD9ZHJ07/
 * mailing list: gsoc2018plonecli@plone.org
+* [[Logbook]]
 
 # Project / Repositories
 
