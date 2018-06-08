@@ -32,4 +32,5 @@ As the second command `i18ndude sync --pot {{{ package.dottedname }}}.pot */LC_M
 # 2018-06-08
 current ticket: #45
 I'm currently working on adding BrowserView to see if the current setup works.
+
 ...
