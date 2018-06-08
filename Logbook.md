@@ -32,6 +32,6 @@ As the second command `i18ndude sync --pot {{{ package.dottedname }}}.pot */LC_M
 # 2018-06-08
 current ticket: #45
 
-I'm currently working on adding BrowserView to see if the current setup works.
+I'm currently working on adding BrowserView to see if the current setup works. And I finished with german translation. You can see it [here](https://github.com/kakshay21/collective.todo). And you can see the BrowserView at http://localhost:8080/Plone/@@translate after choosing German language. I understood the workflow. Though I go for manual translation because `msginit` is not installed on my system and didn't find a working way to install it on macos.
 
 ...
