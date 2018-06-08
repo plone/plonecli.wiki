@@ -2,7 +2,7 @@
 
 current ticket: #45
 
-I read documentation about i18ndude and translating string in general. For better understanding, I compared few packages such as this. Earlier today, I focussed on understanding buildout and fixing previous PR.
+I read documentation about i18ndude and translating string in general. For better understanding, I compared few packages such as this. Earlier today, I focussed on understanding buildout and fixing the previous PR.
 
 # 2018-06-04
 current ticket: #290
@@ -16,6 +16,20 @@ I'm stuck at #290.
 current ticket: #290, #292
 
 We(Maik and I) concluded to use a custom filter and make a wrapper for `to_bolean` method and add unittest for this method and well as skeleton test to test new filter. Created a new issue for this and made changes in the same branch as for #290. Made sufficient changes in the templates as well.
-I finished that work and started to work in the previous assigned ticket (#45).
+I finished that work and started to work on the previously assigned ticket (#45).
 
+# 2018-06-06
+current ticket: #45
+
+I read about MessageFactory and i18ndude which includes commands like rebuild, sync, merge etc. Then after the meeting, I made another PR with changes in CHANGES.rst and little not in base.py about filters.
+
+# 2018-06-07
+current ticket: #45
+
+Added command in buildout.cfg of addon and debug changes in .pot file.
+As the second command `i18ndude sync --pot {{{ package.dottedname }}}.pot */LC_MESSAGES/{{{ package.dottedname }}}.po;` gives back warning as there is no file and no directory while running `plonecli build`. So I thought to add at least en/LC_MESSAGE/{{{ package.dottedname }}}.po in the bobtemplates.plone. And this will not throw any errors/Warnings. 
+
+# 2018-06-08
+current ticket: #45
+I'm currently working on adding BrowserView to see if the current setup works or not.
 ...
