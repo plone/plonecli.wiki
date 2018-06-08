@@ -21,15 +21,15 @@ I finished that work and started to work on the previously assigned ticket (#45)
 # 2018-06-06
 current ticket: #45
 
-I read about MessageFactory and i18ndude which includes commands like rebuild, sync, merge etc. Then after the meeting, I made another PR with changes in CHANGES.rst and little not in base.py about filters.
+I read about MessageFactory and i18ndude which includes commands like rebuild, sync, merge etc. Then after the meeting, I made another PR with changes in CHANGES.rst and little note in base.py about filters.
 
 # 2018-06-07
 current ticket: #45
 
 Added command in buildout.cfg of addon and debug changes in .pot file.
-As the second command `i18ndude sync --pot {{{ package.dottedname }}}.pot */LC_MESSAGES/{{{ package.dottedname }}}.po;` gives back warning as there is no file and no directory while running `plonecli build`. So I thought to add at least en/LC_MESSAGE/{{{ package.dottedname }}}.po in the bobtemplates.plone. And this will not throw any errors/Warnings. 
+As the second command `i18ndude sync --pot {{{ package.dottedname }}}.pot */LC_MESSAGES/{{{ package.dottedname }}}.po;` gives back warning as there is no file and no directory while running `plonecli build`. So I thought to add at least en/LC_MESSAGE/{{{ package.dottedname }}}.po in the bobtemplates.plone. And this will not throw any errors/Warnings. Then I started to add BrowserView in that package to verify if the current setup works or not.
 
 # 2018-06-08
 current ticket: #45
-I'm currently working on adding BrowserView to see if the current setup works or not.
+I'm currently working on adding BrowserView to see if the current setup works.
 ...
