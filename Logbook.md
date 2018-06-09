@@ -32,6 +32,11 @@ As the second command `i18ndude sync --pot {{{ package.dottedname }}}.pot */LC_M
 # 2018-06-08
 current ticket: #45
 
-I'm currently working on adding BrowserView to see if the current setup works. And I finished with german translation. You can see it [here](https://github.com/kakshay21/collective.todo). And you can see the BrowserView at http://localhost:8080/Plone2/@@translate after choosing German language and for English it's there at http://localhost:8080/Plone/@@translate. I understood the workflow. Though I went for manual translation because `msginit` is not installed on my system and didn't find a working way to install it on macos.
+I'm currently working on adding BrowserView to see if the current setup works. And I finished with german translation. You can see it [here](https://github.com/kakshay21/collective.todo). And you can see the BrowserView at http://localhost:8080/Plone2/@@translate after choosing German language and for English, it's there at http://localhost:8080/Plone/@@translate. I understood the workflow. Though I went for manual translation because `msginit` is not installed on my system and didn't find a working way to install it on macos.
+
+# 2018-06-09
+current ticket: #45, #22
+
+Pushed my code [#294](https://github.com/plone/bobtemplates.plone/pull/294). Started to work on #22 for a while as I think other works on #45 need little discussion.
 
 ...
