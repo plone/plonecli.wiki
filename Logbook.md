@@ -39,4 +39,15 @@ current ticket: #45, #22
 
 Pushed my code [#294](https://github.com/plone/bobtemplates.plone/pull/294). Started to work on #22 for a while as I think other works on #45 need little discussion.
 
+# 2018-06-10
+current ticket: #22
+
+Pushed my code [#295](https://github.com/plone/bobtemplates.plone/pull/295) on another issue. I'm not confirm
+if it's not the correct way to go. So I didn't add tests for this.
+
+# 2018-06-12
+current ticket: #22
+
+Added `plonecli config` command to plonecli.
+
 ...
