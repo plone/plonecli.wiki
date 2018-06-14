@@ -56,7 +56,7 @@ current ticket: #22, #212
 Add config command to plonecli with default value as previous settings in the mrbob config. Shifted changes in .gitignore and buildout template to addon from buildout.
 
 # 2018-06-14
-current ticket: #22, #212
+current ticket: #45, #280
 
 Made few changes in translate.pt in collective.todo package. And started to work on adding view subtemplate.
 
