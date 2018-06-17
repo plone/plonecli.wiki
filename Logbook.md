@@ -60,4 +60,14 @@ current ticket: #45, #280
 
 Made few changes in translate.pt in collective.todo package. And started to work on adding view subtemplate.
 
+# 2018-06-15
+current ticket: #45, #280
+
+Pushed changes in the collective.todo and worked on adding questions on view subtemplate.
+
+# 2018-06-17
+current ticket: #45, #280
+
+Made preliminary subtemplate for the view and adding hooks.
+ 
 ...
