@@ -78,6 +78,6 @@ I was stuck with that problem the whole day and didn't realize this was due to _
 # 2018-06-19
 current ticket: #280
 
-Fixed lint errors and I noticed one problem as in configure.zcml when we add more view templates, then the previous changes get removed.
+Fixed lint errors and I noticed one problem as in configure.zcml when we add more view templates, then the previous changes get removed. So I used configure.zcml.example file to fix this issue.
 
 ...
