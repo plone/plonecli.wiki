@@ -69,5 +69,15 @@ Pushed changes in the collective.todo and worked on adding questions on view sub
 current ticket: #45, #280
 
 Made preliminary subtemplate for the view and adding hooks.
- 
+
+# 2018-06-18
+current ticket: #280
+
+I was stuck with that problem the whole day and didn't realize this was due to __init__.py in the view subtemplate. Then I changed the subtemplate structure and made few tweaks in the configure.zcml and tested the view. And then pushed the code.
+
+# 2018-06-19
+current ticket: #280
+
+Fixed lint errors and I noticed one problem as in configure.zcml when we add more view templates, then the previous changes get removed.
+
 ...
