@@ -80,4 +80,13 @@ current ticket: #280
 
 Fixed lint errors and I noticed one problem as in configure.zcml when we add more view templates, then the previous changes get removed. So I used configure.zcml.example file to fix this issue.
 
+# 2018-06-20
+current ticket: #45
+
+Added my code to update_locale in [collective.todo](https://github.com/kakshay21/collective.todo) for experimentation.
+
+# 2018-06-23
+current ticket: #45, #22, #280
+
+My laptop got new SSD (older one got issues), so installing all these took time. I was stuck with macOS version of Python2.7.15 as had few issues in installing brew's one. Got stuck with few random problems which were not even there when I was working on the same code before swapping the new SSD. Finally installed brew's Python and all those problems disappeared. Fixed the #45 and #22 with all suggested changes.
 ...
