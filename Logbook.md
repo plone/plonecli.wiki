@@ -88,6 +88,6 @@ Added my code to update_locale in [collective.todo](https://github.com/kakshay21
 # 2018-06-23
 current ticket: #45, #22, #280
 
-My laptop got new SSD (older one got issues), so installing all these took time. I was stuck with macOS version of Python2.7.15 as had few issues in installing brew's one. Got stuck with few random problems which were not even there when I was working on the same code before swapping the new SSD. Finally installed brew's Python and all those problems disappeared. Fixed the #45 and #22 with all suggested changes. And in #280 added few questions in view subtemplate and removed unnecessary ones.
+My laptop got new SSD (older one had issues), so installing all these took time. I was stuck with macOS version of Python2.7.15 as had few issues in installing brew's one. Got stuck with few random problems which were not even there when I was working on the same code before swapping the new SSD. Finally installed brew's Python and all those problems disappeared. Fixed the #45 and #22 with all suggested changes. And in #280 added few questions in view subtemplate and removed unnecessary ones with skip question hooks.
 
 ...
