@@ -93,6 +93,6 @@ My laptop got new SSD (older one had issues), so installing all these took time.
 # 2018-06-23
 current ticket: #280
 
-Added questions with their edge cases in the template and python class. Added unittests, skeleton tests and subtemplate with all suggested changes. The test from skeleton tests will give some error because I need to fix tests on the view in the generated package.
+Added questions with their edge cases in the template and python class. Added unittests, skeleton tests and subtemplate with all suggested changes. The test from skeleton tests will give some error because I need to fix tests of view in the generated package.
 
 ...
