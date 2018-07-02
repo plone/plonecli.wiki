@@ -95,4 +95,9 @@ current ticket: #280
 
 Added questions with their edge cases in the template and python class. Added unittests, skeleton tests and subtemplate with all suggested changes. The test from skeleton tests will give some error because I need to fix tests of view in the generated package.
 
+# 2018-07-02
+current ticket: #281
+
+Learned about creating viewlet and managing it in a viewletmanager. Tried to create a package without view to see if viewlet can exist without a view. Added initial files structure in bobtemplates.plone.
+
 ...
