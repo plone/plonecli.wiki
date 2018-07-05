@@ -100,4 +100,14 @@ current ticket: #281
 
 Learned about creating viewlet and managing it in a viewletmanager. Tried to create a package without view to see if viewlet can exist without a view. Added initial files structure in bobtemplates.plone.
 
+# 2018-07-03
+current ticket: #281
+
+Removed viewlet manager and unnecessary things. Viewlet was working fine in collective.myviewlets. Added the viewlet subtemplate in bobtemplates.plone in the [PR](https://github.com/plone/bobtemplates.plone/pull/307). This is in progress as I need to add tests.
+
+# 2018-07-05
+current ticket: #281
+
+In progress ...
+
 ...
