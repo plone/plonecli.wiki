@@ -108,6 +108,10 @@ Removed viewlet manager and unnecessary things. Viewlet was working fine in coll
 # 2018-07-05
 current ticket: #281
 
-In progress ...
+Added package and skeleton tests. Fix browser layer name and other small improvements (fix) in the subtemplate.
+
+# 2018-07-06
+current ticket: #281
+
 
 ...
