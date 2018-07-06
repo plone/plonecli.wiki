@@ -111,7 +111,7 @@ current ticket: #281
 Added package and skeleton tests. Fix browser layer name and other small improvements (fix) in the subtemplate.
 
 # 2018-07-06
-current ticket: #281
+current ticket: #130
 
-
+Read documentation on portlet. Started to implemented in a package. I'm using zope.formlib and using docs of plone 4, as it have much better guide for beginner.  
 ...
