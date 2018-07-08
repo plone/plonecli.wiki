@@ -114,4 +114,10 @@ Added package and skeleton tests. Fix browser layer name and other small improve
 current ticket: #130
 
 Read documentation on portlet. Started to implemented in a package. I'm using zope.formlib and using docs of plone 4, as it have much better guide for beginner.  
+
+# 2018-07-07
+current ticket: #130
+
+Pushed working portlet at https://github.com/kakshay21/collective.myportlets. I followed [Plone 4](https://docs.plone.org/4/en/old-reference-manuals/portlets/architecture.html) docs and removed zope.formlib with z3c.form.
+
 ...
