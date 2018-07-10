@@ -123,7 +123,7 @@ Pushed working portlet at https://github.com/kakshay21/collective.myportlets. I 
 # 2018-07-09
 current ticket: #280
 
-Worked on __call__ method of view to have UI element even in the case when we just have python class. Explored documentation to find a workaround for this. Tried to render it with just raw string to have Plone UI but failed. Tried to load a remote template in the runtime but after using it felt like not useful at all as it creates the template file which we don't want. So in the end, decided to just a raw string without any Plone UI in the case when only Python class is used and no template.
+Worked on `__call__` method of view to have UI element even in the case when we just have python class. Explored documentation to find a workaround for this. Tried to render it with just raw string to have Plone UI but failed. Tried to load a remote template in the runtime but after using it felt like not useful at all as it creates the template file which we don't want. So in the end, decided to just a raw string without any Plone UI in the case when only Python class is used and no template.
 
 # 2018-07-10
 current ticket: #280
