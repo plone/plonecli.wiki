@@ -128,6 +128,14 @@ Worked on `__call__` method of view to have UI element even in the case when we 
 # 2018-07-10
 current ticket: #280
 
-Made changes in view template and in the python class as mentioned in the review. Add tests to validate template, python file names. Add tests in the package to test the view's output...
+Made changes in view template and in the python class as mentioned in the review. Add tests to validate template, python file names. Add tests in the package to test the view's output.
 
-...
+# 2018-07-11
+current ticket: #280
+
+Add the same changes in viewlet and added tests. While adding viewlet test in the generated package I felt that we need to have viewlet manager in order to check for viewlets inside it. But we can use the existing ones as of right now we're using an existing viewlet manager.
+
+# 2018-07-12
+current ticket: #280
+
+From the meeting discussion, I added the dynamic name in the delete files, shifted tests in the integration test and fixed package test for this ...
