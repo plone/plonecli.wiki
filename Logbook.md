@@ -138,4 +138,22 @@ Add the same changes in viewlet and added tests. While adding viewlet test in th
 # 2018-07-12
 current ticket: #280
 
-From the meeting discussion, I added the dynamic name in the delete files, shifted tests in the integration test and fixed package test for this ...
+From the meeting discussion, I added the dynamic name in the delete files, shifted tests in the integration test 
+and fixed package test for this.
+
+# 2018-07-13
+current ticket: #280
+
+I searched everywhere to find about configuration to bind a view to a specific folder. I searched through every package to get right configuration replacement of the wildcard (for="*"). Then I learned to create folder using `structure` in profile/defaults.
+
+# 2018-07-14
+current ticket: #280
+
+When I didn't get the right configuration to bind the view to a specific folder, I thought to make a logic in the view itself. Then I implemented the same in the view subtemplate.
+
+# 2018-07-15
+current ticket: #280
+
+And then I added tests for the correct folder and also for the wrong folder to check that view is not rendered in that folder. I was stuck in adding tests for the wrong folder as I thought to use "NotFound" exception from urllib2. But @enclope suggested the right one and learned to use grep.
+
+...
