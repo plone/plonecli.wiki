@@ -21,7 +21,7 @@ My proposal for GSoC 2018 was to implement subtemplates for bobtemplates.plone a
 | Week 5 | shift changes from buildout to addon | [#297](https://github.com/plone/bobtemplates.plone/pull/291) |
 | Week 6 | Add buildout script to create/update locales | [#304](https://github.com/plone/bobtemplates.plone/pull/304) |
 | Week 7-8 | Add sub-template "view" to create views | [#299](https://github.com/plone/bobtemplates.plone/pull/299) |
-| Week 9 | Add a sub-template "viewlet" | [#281](https://github.com/plone/bobtemplates.plone/issues/281) |
+| Week 9 | Add a sub-template "viewlet" | [#281](https://github.com/plone/bobtemplates.plone/pull/307) |
 | Week 10 | Replace stringcase library by case_conversion library | [#312](https://github.com/plone/bobtemplates.plone/pull/312) |
 | Week 10 | Create portlet | [#308](https://github.com/plone/bobtemplates.plone/pull/308) |
 | Week 11 | Add -t and -s option to the test command  | [#31](https://github.com/plone/plonecli/pull/31) |
