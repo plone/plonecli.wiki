@@ -29,6 +29,20 @@ Weekly Blog : https://medium.com/@k.akshay9721/ <br>
 ## All PRs
 | Week # | Goals | Status/PR Links (if any) |
 | ---------- | --------------- | ---------- |
-| Week 1,2 | UnicodeDecodeError on plonecli config #32 | [#32](https://github.com/plone/plonecli/issues/32) |-
-
+| Week 1 | Hide filter options in FTI settings, when dexterity_type_base_class is 'Item' | [#289](https://github.com/plone/bobtemplates.plone/pull/289) |-
+| Week 2 | If global_allow is False, ask for parent containter content_type   | [#284](https://github.com/plone/bobtemplates.plone/pull/284) |-
+| Week 3 | Add version option   | [#24](https://github.com/plone/plonecli/pull/24) |-
+| Week 4 | Add conditional test for content_type sub-template | [#290](https://github.com/plone/bobtemplates.plone/pull/290) |-
+| Week 4 | Create custom to_boolean jinja filter | [#292](https://github.com/plone/bobtemplates.plone/pull/290/commits/6059570cd18c58d19236c9d3c2171d2deea686e5) |-
+| Week 4 | Prepare package for mockup pattern development | [#291](https://github.com/plone/bobtemplates.plone/pull/291) |-
+| Week 5 | Prepare package for mockup pattern development | [#297](https://github.com/plone/bobtemplates.plone/pull/297) |-
+| Week 5 | Add configure command to set user defaults for mrbob  | [#26](https://github.com/plone/plonecli/pull/26) |-
+| Week 5 | shift changes from buildout to addon | [#297](https://github.com/plone/bobtemplates.plone/pull/291) |-
+| Week 6 | Add buildout script to create/update locales | [#304](https://github.com/plone/bobtemplates.plone/pull/304) |-
+| Week 7-8 | Add sub-template "view" to create views | [#299](https://github.com/plone/bobtemplates.plone/pull/299) |-
+| Week 9 | Add a sub-template "viewlet" | [#281](https://github.com/plone/bobtemplates.plone/issues/281) |-
+| Week 10 | Replace stringcase library by case_conversion library | [#312](https://github.com/plone/bobtemplates.plone/pull/312) |-
+| Week 10 | Create portlet | [#308](https://github.com/plone/bobtemplates.plone/pull/308) |-
+| Week 11 | Add -t and -s option to the test command  | [#31](https://github.com/plone/plonecli/pull/31) |-
+Write proper unit tests, aim for 100% unit test coverage
 Discussions : https://gitter.im/plone/plonecli <br>
