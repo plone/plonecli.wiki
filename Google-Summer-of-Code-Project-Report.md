@@ -24,7 +24,7 @@ My proposal for GSoC 2018 was to implement subtemplates for bobtemplates.plone a
 I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers. I am really thankful to the Plone community for giving me this opportunity to work on this project.
 
 ## All PRs
-| Week #  | Issues/Features/Bug Fixes | PR Links |
+| Week ##  | Issues/Features/Bug Fixes | PR Links |
 | ---------- | --------------- | ---------- |
 | Week 1 | Hide filter options in FTI settings, when dexterity_type_base_class is 'Item' | [#289](https://github.com/plone/bobtemplates.plone/pull/289) |-
 | Week 2 | If global_allow is False, ask for parent containter content_type   | [#284](https://github.com/plone/bobtemplates.plone/pull/284) |-
