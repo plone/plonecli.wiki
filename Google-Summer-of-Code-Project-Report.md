@@ -41,11 +41,12 @@ I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexa
 | Week 10 | Replace stringcase library by case_conversion library | [#312](https://github.com/plone/bobtemplates.plone/pull/312) |-
 | Week 10 | Create portlet | [#308](https://github.com/plone/bobtemplates.plone/pull/308) |-
 | Week 11 | Add -t and -s option to the test command  | [#31](https://github.com/plone/plonecli/pull/31) |-
-| Week 11 | ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables' | [#33](https://github.com/plone/plonecli/issues/33) |-
-| Week 11 | UnicodeDecodeError on plonecli config  | [#33](https://github.com/plone/plonecli/issues/33) |-
+| Week 11 | ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables' | [#35](https://github.com/plone/plonecli/pull/35) |-
+| Week 11 | UnicodeDecodeError on plonecli config  | [#35](https://github.com/plone/plonecli/pull/35) |-
 | Week 12 | Write proper unit tests, aim for 100% unit test coverage | Ongoing |-
 
 ### References: <br>
 Daily LogBook : https://github.com/plone/plonecli/wiki/Logbook <br>
 Weekly Blog : https://medium.com/@k.akshay9721/ <br>
+Project Progress Board : https://github.com/orgs/plone/projects/2 <br>
 Discussions : https://gitter.im/plone/plonecli <br>
