@@ -10,24 +10,24 @@ My proposal for GSoC 2018 was to implement/improve subtemplates for bobtemplates
 ## Short Overview
 | Week # | Issues/Features/Bug Fixes | PR Links |
 | ---------- | --------------- | ---------- |
-| Week 1  | Hide filter options in FTI settings, when dexterity_type_base_class is 'Item' | [#289](https://github.com/plone/bobtemplates.plone/pull/289) |
-| Week 2  | If global_allow is False, ask for parent containter content_type   | [#284](https://github.com/plone/bobtemplates.plone/pull/284) |
-| Week 3  | Add version option   | [#24](https://github.com/plone/plonecli/pull/24) |
-| Week 4  | Add conditional test for content_type sub-template | [#290](https://github.com/plone/bobtemplates.plone/pull/290) |
-| Week 4  | Create custom to_boolean jinja filter | [#292](https://github.com/plone/bobtemplates.plone/pull/290/commits/6059570cd18c58d19236c9d3c2171d2deea686e5) |
-| Week 4  | Prepare package for mockup pattern development | [#291](https://github.com/plone/bobtemplates.plone/pull/291) |
-| Week 5  | Prepare package for mockup pattern development | [#297](https://github.com/plone/bobtemplates.plone/pull/297) |
-| Week 5  | Add configure command to set user defaults for mrbob  | [#26](https://github.com/plone/plonecli/pull/26) |
-| Week 5  | shift changes from buildout to addon | [#297](https://github.com/plone/bobtemplates.plone/pull/291) |
-| Week 6  | Add buildout script to create/update locales | [#304](https://github.com/plone/bobtemplates.plone/pull/304) |
-| Week 7-8 | Add sub-template "view" to create views | [#299](https://github.com/plone/bobtemplates.plone/pull/299) |
-| Week 9 | Add a sub-template "viewlet" | [#281](https://github.com/plone/bobtemplates.plone/pull/307) |
-| Week 10 | Replace stringcase library by case_conversion library | [#312](https://github.com/plone/bobtemplates.plone/pull/312) |
-| Week 10 | Create portlet | [#308](https://github.com/plone/bobtemplates.plone/pull/308) |
-| Week 11 | Add -t and -s option to the test command  | [#31](https://github.com/plone/plonecli/pull/31) |
-| Week 11 | ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables' | [#35](https://github.com/plone/plonecli/pull/35) |-
-| Week 11 | UnicodeDecodeError on plonecli config  | [#35](https://github.com/plone/plonecli/pull/35) |
-| Week 12 | Write proper unit tests, aim for 100% unit test coverage | Ongoing |-
+| Week I  | Hide filter options in FTI settings, when dexterity_type_base_class is 'Item' | [#289](https://github.com/plone/bobtemplates.plone/pull/289) |
+| Week II  | If global_allow is False, ask for parent containter content_type   | [#284](https://github.com/plone/bobtemplates.plone/pull/284) |
+| Week III  | Add version option   | [#24](https://github.com/plone/plonecli/pull/24) |
+| Week IV  | Add conditional test for content_type sub-template | [#290](https://github.com/plone/bobtemplates.plone/pull/290) |
+| Week IV  | Create custom to_boolean jinja filter | [#292](https://github.com/plone/bobtemplates.plone/pull/290/commits/6059570cd18c58d19236c9d3c2171d2deea686e5) |
+| Week IV  | Prepare package for mockup pattern development | [#291](https://github.com/plone/bobtemplates.plone/pull/291) |
+| Week V  | Prepare package for mockup pattern development | [#297](https://github.com/plone/bobtemplates.plone/pull/297) |
+| Week V  | Add configure command to set user defaults for mrbob  | [#26](https://github.com/plone/plonecli/pull/26) |
+| Week V  | shift changes from buildout to addon | [#297](https://github.com/plone/bobtemplates.plone/pull/291) |
+| Week VI  | Add buildout script to create/update locales | [#304](https://github.com/plone/bobtemplates.plone/pull/304) |
+| Week VII-VIII | Add sub-template "view" to create views | [#299](https://github.com/plone/bobtemplates.plone/pull/299) |
+| Week IX | Add a sub-template "viewlet" | [#281](https://github.com/plone/bobtemplates.plone/pull/307) |
+| Week X | Replace stringcase library by case_conversion library | [#312](https://github.com/plone/bobtemplates.plone/pull/312) |
+| Week X | Create portlet | [#308](https://github.com/plone/bobtemplates.plone/pull/308) |
+| Week XI | Add -t and -s option to the test command  | [#31](https://github.com/plone/plonecli/pull/31) |
+| Week XI | ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables' | [#35](https://github.com/plone/plonecli/pull/35) |-
+| Week XI | UnicodeDecodeError on plonecli config  | [#35](https://github.com/plone/plonecli/pull/35) |
+| Week XII | Write proper unit tests, aim for 100% unit test coverage | -- |-
 
 ### Community Bonding Period - <br>
 During this period, we mainly discussed the scope of the project and added doable tasks, arranged in order of difficulty/time involved, in the [Progress Board](https://github.com/orgs/plone/projects/2). 
