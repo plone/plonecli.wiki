@@ -5,21 +5,21 @@ See [blog-site](https://medium.com/@k.akshay9721/) for a weekly break-up of my p
 I'm [Kumar Akshay](https://github.com/kakshay21) studing Electronics and Telecommuniction at SGSITS, Indore.
 
 ## Goal of the project: <br>
-My proposal for GSoC 2018 was to implement subtemplates for bobtemplates.plone and improve plonecli.
+My proposal for GSoC 2018 was to implement/improve subtemplates for bobtemplates.plone and improve plonecli.
 
 ## Short Overview
-| Week ## | Issues/Features/Bug Fixes | PR Links |
+| Week # | Issues/Features/Bug Fixes | PR Links |
 | ---------- | --------------- | ---------- |
-| Week 1 | Hide filter options in FTI settings, when dexterity_type_base_class is 'Item' | [#289](https://github.com/plone/bobtemplates.plone/pull/289) |
-| Week 2 | If global_allow is False, ask for parent containter content_type   | [#284](https://github.com/plone/bobtemplates.plone/pull/284) |
-| Week 3 | Add version option   | [#24](https://github.com/plone/plonecli/pull/24) |
-| Week 4 | Add conditional test for content_type sub-template | [#290](https://github.com/plone/bobtemplates.plone/pull/290) |
-| Week 4 | Create custom to_boolean jinja filter | [#292](https://github.com/plone/bobtemplates.plone/pull/290/commits/6059570cd18c58d19236c9d3c2171d2deea686e5) |
-| Week 4 | Prepare package for mockup pattern development | [#291](https://github.com/plone/bobtemplates.plone/pull/291) |
-| Week 5 | Prepare package for mockup pattern development | [#297](https://github.com/plone/bobtemplates.plone/pull/297) |
-| Week 5 | Add configure command to set user defaults for mrbob  | [#26](https://github.com/plone/plonecli/pull/26) |
-| Week 5 | shift changes from buildout to addon | [#297](https://github.com/plone/bobtemplates.plone/pull/291) |
-| Week 6 | Add buildout script to create/update locales | [#304](https://github.com/plone/bobtemplates.plone/pull/304) |
+| Week 1  | Hide filter options in FTI settings, when dexterity_type_base_class is 'Item' | [#289](https://github.com/plone/bobtemplates.plone/pull/289) |
+| Week 2  | If global_allow is False, ask for parent containter content_type   | [#284](https://github.com/plone/bobtemplates.plone/pull/284) |
+| Week 3  | Add version option   | [#24](https://github.com/plone/plonecli/pull/24) |
+| Week 4  | Add conditional test for content_type sub-template | [#290](https://github.com/plone/bobtemplates.plone/pull/290) |
+| Week 4  | Create custom to_boolean jinja filter | [#292](https://github.com/plone/bobtemplates.plone/pull/290/commits/6059570cd18c58d19236c9d3c2171d2deea686e5) |
+| Week 4  | Prepare package for mockup pattern development | [#291](https://github.com/plone/bobtemplates.plone/pull/291) |
+| Week 5  | Prepare package for mockup pattern development | [#297](https://github.com/plone/bobtemplates.plone/pull/297) |
+| Week 5  | Add configure command to set user defaults for mrbob  | [#26](https://github.com/plone/plonecli/pull/26) |
+| Week 5  | shift changes from buildout to addon | [#297](https://github.com/plone/bobtemplates.plone/pull/291) |
+| Week 6  | Add buildout script to create/update locales | [#304](https://github.com/plone/bobtemplates.plone/pull/304) |
 | Week 7-8 | Add sub-template "view" to create views | [#299](https://github.com/plone/bobtemplates.plone/pull/299) |
 | Week 9 | Add a sub-template "viewlet" | [#281](https://github.com/plone/bobtemplates.plone/pull/307) |
 | Week 10 | Replace stringcase library by case_conversion library | [#312](https://github.com/plone/bobtemplates.plone/pull/312) |
@@ -30,18 +30,22 @@ My proposal for GSoC 2018 was to implement subtemplates for bobtemplates.plone a
 | Week 12 | Write proper unit tests, aim for 100% unit test coverage | Ongoing |-
 
 ### Community Bonding Period - <br>
-There was a little confusion in adding docker support to plonecli as exact feature was not clear at that time. So we shifted that part of the project and added few issues as well as removed those issues which were already fixed. So mainly we discussed about the scope of the project and added doable tasks in the [Progress Board](https://github.com/orgs/plone/projects/2) 
-### Progress during First Phase - <br>
+During this period, we mainly discussed the scope of the project and added doable tasks, arranged in order of difficulty/time involved, in the [Progress Board](https://github.com/orgs/plone/projects/2). 
+There was a little confusion in adding docker support to plonecli as the exact feature was not clear at that time. So we shifted that part of the project and added few other issues, as well as, removed those issues which were already fixed.
 
+### Progress during First Phase - <br>
+During this period, I worked on improving `content_type` subtemplate.
 
 ### Progress during Second Phase - <br>
 
 ### Progress during Third Phase - <br>
 
-### Things that were planned but didn't get done during GSoC (Future Work):
+### Things that were planned but not finished during GSoC:
+* Write proper unit tests, aim for 100% unit test coverage <br>
+Unit tests for all new features are already at 92% but there is some work required for othe parts that was introduced before the GSoC period.
 
 ### Conclusion: <br>
-I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers. I am really thankful to the Plone community for giving me this opportunity to work on this project.
+I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers in every possible way. I am really thankful to the Plone community for giving me this opportunity to work on this project.
 
 ### References: <br>
 Daily LogBook : https://github.com/plone/plonecli/wiki/Logbook <br>
