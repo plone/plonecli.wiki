@@ -44,5 +44,8 @@ Weekly Blog : https://medium.com/@k.akshay9721/ <br>
 | Week 10 | Replace stringcase library by case_conversion library | [#312](https://github.com/plone/bobtemplates.plone/pull/312) |-
 | Week 10 | Create portlet | [#308](https://github.com/plone/bobtemplates.plone/pull/308) |-
 | Week 11 | Add -t and -s option to the test command  | [#31](https://github.com/plone/plonecli/pull/31) |-
-Write proper unit tests, aim for 100% unit test coverage
+| Week 11 | ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables' | [#33](https://github.com/plone/plonecli/issues/33) |-
+| Week 11 | UnicodeDecodeError on plonecli config  | [#33](https://github.com/plone/plonecli/issues/33) |-
+| Week 12 | Write proper unit tests, aim for 100% unit test coverage | Ongoing |-
+
 Discussions : https://gitter.im/plone/plonecli <br>
