@@ -42,7 +42,7 @@ During this period, I worked on improving `content_type` subtemplate.
 
 ### Things that were planned but not finished during GSoC:
 * Write proper unit tests, aim for 100% unit test coverage <br>
-Unit tests for all new features are already at 92% but there is some work required for othe parts that was introduced before the GSoC period.
+Unit tests for all new features are already at 92% but there is some work required for other parts that was introduced before the GSoC period.
 
 ### Conclusion: <br>
 I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers in every possible way. I am really thankful to the Plone community for giving me this opportunity to work on this project.
