@@ -23,9 +23,6 @@ My proposal for GSoC 2018 was to implement subtemplates for bobtemplates.plone a
 ### Conclusion: <br>
 I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers. I am really thankful to the Plone community for giving me this opportunity to work on this project.
 
-### References: <br>
-Daily LogBook : https://github.com/plone/plonecli/wiki/Logbook <br>
-Weekly Blog : https://medium.com/@k.akshay9721/ <br>
 ## All PRs
 | Week # | Goals | Status/PR Links (if any) |
 | ---------- | --------------- | ---------- |
@@ -48,4 +45,7 @@ Weekly Blog : https://medium.com/@k.akshay9721/ <br>
 | Week 11 | UnicodeDecodeError on plonecli config  | [#33](https://github.com/plone/plonecli/issues/33) |-
 | Week 12 | Write proper unit tests, aim for 100% unit test coverage | Ongoing |-
 
+### References: <br>
+Daily LogBook : https://github.com/plone/plonecli/wiki/Logbook <br>
+Weekly Blog : https://medium.com/@k.akshay9721/ <br>
 Discussions : https://gitter.im/plone/plonecli <br>
