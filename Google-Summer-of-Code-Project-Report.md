@@ -6,24 +6,8 @@ I'm [Kumar Akshay](https://github.com/kakshay21) studing Electronics and Telecom
 
 ## Goal of the project: <br>
 My proposal for GSoC 2018 was to implement subtemplates for bobtemplates.plone and improve plonecli.
- 
-### Community Bonding Period - <br>
 
-### Progress during First Phase - <br>
-
-
-### Progress during Second Phase - <br>
-
-### Progress during Third Phase - <br>
-
-### Immediate Goal: 
-
-### Things that were planned but didn't get done during GSoC (Future Work):
-
-### Conclusion: <br>
-I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers. I am really thankful to the Plone community for giving me this opportunity to work on this project.
-
-### Link to all Pull Requests
+## Short Overview
 | Week ## | Issues/Features/Bug Fixes | PR Links |
 | ---------- | --------------- | ---------- |
 | Week 1 | Hide filter options in FTI settings, when dexterity_type_base_class is 'Item' | [#289](https://github.com/plone/bobtemplates.plone/pull/289) |
@@ -44,6 +28,20 @@ I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexa
 | Week 11 | ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables' | [#35](https://github.com/plone/plonecli/pull/35) |-
 | Week 11 | UnicodeDecodeError on plonecli config  | [#35](https://github.com/plone/plonecli/pull/35) |
 | Week 12 | Write proper unit tests, aim for 100% unit test coverage | Ongoing |-
+
+### Community Bonding Period - <br>
+There was a little confusion in adding docker support to plonecli as exact feature was not clear at that time. So we shifted that part of the project and added few issues as well as removed those issues which were already fixed. So mainly we discussed about the scope of the project and added doable tasks in the [Progress Board](https://github.com/orgs/plone/projects/2) 
+### Progress during First Phase - <br>
+
+
+### Progress during Second Phase - <br>
+
+### Progress during Third Phase - <br>
+
+### Things that were planned but didn't get done during GSoC (Future Work):
+
+### Conclusion: <br>
+I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers. I am really thankful to the Plone community for giving me this opportunity to work on this project.
 
 ### References: <br>
 Daily LogBook : https://github.com/plone/plonecli/wiki/Logbook <br>
