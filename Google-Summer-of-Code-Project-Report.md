@@ -30,7 +30,7 @@ This project is about improving plonecli and bobtemplates by adding sub-template
 | Week XI | ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables' | [#35](https://github.com/plone/plonecli/pull/35) |-
 | Week XI | UnicodeDecodeError on plonecli config  | [#35](https://github.com/plone/plonecli/pull/35) |
 | Week XII | Write proper unit tests, aim for 100% unit test coverage | -- |-
-## Work done in different GSoC Phases
+## Work Progress during different GSoC Phases
 ### Community Bonding Period
 During this period, we mainly discussed the scope of the project and added doable tasks, arranged in order of difficulty/time involved, in the [Progress Board](https://github.com/orgs/plone/projects/2). 
 There was a little confusion in adding docker support to plonecli as the exact feature was not clear at that time. So we shifted that part of the project and added few other issues, as well as, removed those issues which were already fixed.<br>
