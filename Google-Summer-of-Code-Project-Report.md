@@ -41,13 +41,16 @@ During this period, I worked on `content_type` subtemplate to have following imp
 * If global_allow is False, ask for parent container content_type
 * tests inside the generated package which also includes robot test.
 
-[Link to blog on this](https://medium.com/@k.akshay9721/coding-phase-has-started-bc480cd56bcb)
+Then we made a release of these new features in [bobtemplates.plone v 3.3.0](https://github.com/plone/bobtemplates.plone/releases/tag/3.3.0)
+
+Detailed information of the features from [the blog](https://medium.com/@k.akshay9721/new-release-of-bobtemplates-plone-ee178d6df49c).
 
 ### Progress during Second Phase - <br>
 During this phase, I worked on a few small tasks like
 * `plonecli -V` command in plonecli.
 * few conditional tests for content_type in bobtemplates.plone.
 * custom filter in jinja environment for tests.
+Then I started to work on implementing a cross platform way to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html).
 
 ### Progress during Third Phase - <br>
 
