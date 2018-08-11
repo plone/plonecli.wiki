@@ -41,7 +41,7 @@ During this period, I worked on `content_type` subtemplate to have following imp
 * tests inside the generated package which also includes robot test.
 
 Then we made a release of these new features in [bobtemplates.plone v 3.3.0](https://github.com/plone/bobtemplates.plone/releases/tag/3.3.0)<br>
-Detailed information on the features from [my blog](https://medium.com/@k.akshay9721/new-release-of-bobtemplates-plone-ee178d6df49c).
+[Blog on these features](https://medium.com/@k.akshay9721/new-release-of-bobtemplates-plone-ee178d6df49c).
 
 ### Progress during Second Phase - <br>
 During this phase, I worked on few relatively smaller tasks like
@@ -52,7 +52,7 @@ During this phase, I worked on few relatively smaller tasks like
 
 Then I started to work on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html) as previous methods doesn't work in Windows.<br>
 Then I began working on adding view subtemplate to bobtemplates.plone.<br>
-[Progress report](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
+[Blog on these features](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
 
 ### Progress during Third Phase - <br>
 
