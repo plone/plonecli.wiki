@@ -1,5 +1,7 @@
+![1_iaxnlarxipnwdwm19ogvyq](https://user-images.githubusercontent.com/13598994/43990223-66ef9494-9d76-11e8-97e1-093120978000.png)
+
 This page gives a detailed report on the work that I did during my 2018 GSoC project.
-See [blog-site](https://medium.com/@k.akshay9721/) for a weekly break-up of my progress and core details of few of the improvements.
+See [this blog](https://medium.com/@k.akshay9721/) for a weekly break-up of my progress and core details of few of the improvements.
 
 ## About me: <br>
 I'm [Kumar Akshay](https://github.com/kakshay21) studing Electronics and Telecommuniction at SGSITS, Indore.
