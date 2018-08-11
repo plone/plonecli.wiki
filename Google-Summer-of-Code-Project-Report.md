@@ -18,9 +18,8 @@ This project is about improving plonecli and bobtemplates by adding sub-template
 | Week IV  | Add conditional test for content_type sub-template | [#290](https://github.com/plone/bobtemplates.plone/pull/290) |
 | Week IV  | Create custom to_boolean jinja filter | [#292](https://github.com/plone/bobtemplates.plone/pull/290/commits/6059570cd18c58d19236c9d3c2171d2deea686e5) |
 | Week IV  | Prepare package for mockup pattern development | [#291](https://github.com/plone/bobtemplates.plone/pull/291) |
-| Week V  | Prepare package for mockup pattern development | [#297](https://github.com/plone/bobtemplates.plone/pull/297) |
 | Week V  | Add configure command to set user defaults for mrbob  | [#26](https://github.com/plone/plonecli/pull/26) |
-| Week V  | shift changes from buildout to addon | [#297](https://github.com/plone/bobtemplates.plone/pull/291) |
+| Week V  | shift changes from buildout to addon | [#297](https://github.com/plone/bobtemplates.plone/pull/297) |
 | Week VI  | Add buildout script to create/update locales | [#304](https://github.com/plone/bobtemplates.plone/pull/304) |
 | Week VII-VIII | Add sub-template "view" to create views | [#299](https://github.com/plone/bobtemplates.plone/pull/299) |
 | Week IX | Add latest commands in README.md | [#18](https://github.com/plone/plonecli/pull/18) |
