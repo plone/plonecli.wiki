@@ -1,15 +1,15 @@
 ![1_iaxnlarxipnwdwm19ogvyq](https://user-images.githubusercontent.com/13598994/43990223-66ef9494-9d76-11e8-97e1-093120978000.png)
 
-This page gives a detailed report on the work that I did during my 2018 GSoC project.
-See [this blog](https://medium.com/@k.akshay9721/) for a weekly break-up of my progress and core details on few of the improvements.
+This page gives a detailed report on the "Command Line Plone Tools" project under GSoC 2018.
+>[Blogs](https://medium.com/@k.akshay9721/) for a weekly break-up of my progress and core details on few of the improvements.
 
 ## About me: <br>
-I'm [Kumar Akshay](https://github.com/kakshay21) studing Electronics and Telecommuniction at SGSITS, Indore.
+I'm [Kumar Akshay](https://github.com/kakshay21) studing Electronics and Telecommuniction at Shri G.S. Institute of Technology and Science, Indore.
 
 ## Goal of the project: <br>
 My proposal for GSoC 2018 was to implement/improve subtemplates for bobtemplates.plone and improve plonecli.
 
-## Short Overview
+## Weekly breakdown of tasks
 | Week # | Issues/Features/Bug Fixes | PR Links |
 | ---------- | --------------- | ---------- |
 | Week I  | Hide filter options in FTI settings, when dexterity_type_base_class is 'Item' | [#289](https://github.com/plone/bobtemplates.plone/pull/289) |
@@ -30,47 +30,43 @@ My proposal for GSoC 2018 was to implement/improve subtemplates for bobtemplates
 | Week XI | ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables' | [#35](https://github.com/plone/plonecli/pull/35) |-
 | Week XI | UnicodeDecodeError on plonecli config  | [#35](https://github.com/plone/plonecli/pull/35) |
 | Week XII | Write proper unit tests, aim for 100% unit test coverage | -- |-
-
+## Work done in different GSoC Phases
 ### Community Bonding Period - <br>
 During this period, we mainly discussed the scope of the project and added doable tasks, arranged in order of difficulty/time involved, in the [Progress Board](https://github.com/orgs/plone/projects/2). 
 There was a little confusion in adding docker support to plonecli as the exact feature was not clear at that time. So we shifted that part of the project and added few other issues, as well as, removed those issues which were already fixed.<br>
-[Link to the blog about this phase](https://medium.com/@k.akshay9721/coding-phase-has-started-bc480cd56bcb).
+>[Link to the blog about this phase](https://medium.com/@k.akshay9721/coding-phase-has-started-bc480cd56bcb).
 
 ### Progress during the first Phase - <br>
-During this period, I worked on `content_type` subtemplate to have following improvements
+During this period, I mainly worked on `content_type` subtemplate to have following improvements
 * hide filter options in FTI settings, when dexterity_type_base_class is 'Item'
 * If global_allow is False, ask for parent container content_type
 * tests inside the generated package which also includes robot test.
-
-Then we made a release of these new features in [bobtemplates.plone v3.3.0](https://github.com/plone/bobtemplates.plone/releases/tag/3.3.0)<br>
-[Blog on these features](https://medium.com/@k.akshay9721/new-release-of-bobtemplates-plone-ee178d6df49c).
+>we made a release of these new features in [bobtemplates.plone v3.3.0](https://github.com/plone/bobtemplates.plone/releases/tag/3.3.0)<br>
+>[Blog on these features](https://medium.com/@k.akshay9721/new-release-of-bobtemplates-plone-ee178d6df49c).
 
 ### Progress during the second Phase - <br>
-During this phase, I worked on a few relatively smaller tasks like
+During this phase, I worked on a variety of tasks from plonecli as well as bobtemplates.plone
 * `plonecli -V` command in plonecli.
 * few conditional tests for content_type in bobtemplates.plone.
 * custom filter in jinja environment for tests.
 * extends .gitignore and buildout.cfg in addon subtemplate.
-
-Then I worked on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html) as previous methods doesn't work in Windows.<br>
-Then I began working on adding view subtemplate to bobtemplates.plone.<br>
-[Blog on these features](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
+* worked on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html) as previous methods doesn't work in Windows.<br>
+* started to add view subtemplate to bobtemplates.plone.<br>
+>[Blog on these features](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
 
 ### Progress during the third Phase - <br>
 During this phase, I majorly worked on bobtemplates.plone
 * Continued work on view subtemplate.
 * Added viewlet subtemplate.
-
-Then we made a release of both [plonecli v0.2.1](https://github.com/plone/plonecli/releases/tag/0.2.1) and [bobtemplates.plone v3.4.1](https://github.com/plone/bobtemplates.plone/releases/tag/3.4.1)<br>
-Then I worked on adding portlet subtemplate.<br>
-Then we found few bugs in plonecli which went unnoticed in the release like
-* ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables'
-* UnicodeDecodeError on plonecli config
-
-I fixed these issues. Then I worked on adding test specific commands like `plonecli test -a`, `plonecli test -t`, `plonecli test -s ` or multiple combinations of these three.
+> we made a release of both [plonecli v0.2.1](https://github.com/plone/plonecli/releases/tag/0.2.1) and [bobtemplates.plone v3.4.1](https://github.com/plone/bobtemplates.plone/releases/tag/3.4.1)<br>
+* worked on adding portlet subtemplate.<br>
+* worked on fixing few bugs in plonecli which went unnoticed in the release
+    * ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables'<br>
+    * UnicodeDecodeError on plonecli config
+* worked on adding test specific commands like `plonecli test -a`, `plonecli test -t`, `plonecli test -s ` or multiple combinations of these three.
 
 ### Things that were planned but not finished during GSoC:
-* Write proper unit tests, aim for 100% unit test coverage <br>
+* write proper unit tests, aim for 100% unit test coverage <br>
 Unit tests for all new features are already at 92% but there is some work required for other parts that were introduced before the GSoC period.
 
 ### Conclusion: <br>
