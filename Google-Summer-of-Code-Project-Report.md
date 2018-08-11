@@ -33,10 +33,21 @@ My proposal for GSoC 2018 was to implement/improve subtemplates for bobtemplates
 During this period, we mainly discussed the scope of the project and added doable tasks, arranged in order of difficulty/time involved, in the [Progress Board](https://github.com/orgs/plone/projects/2). 
 There was a little confusion in adding docker support to plonecli as the exact feature was not clear at that time. So we shifted that part of the project and added few other issues, as well as, removed those issues which were already fixed.
 
+[Link to blog on this](https://medium.com/@k.akshay9721/coding-phase-has-started-bc480cd56bcb)
+
 ### Progress during First Phase - <br>
-During this period, I worked on improving `content_type` subtemplate.
+During this period, I worked on `content_type` subtemplate to have following improvements
+* hide filter options in FTI settings, when dexterity_type_base_class is 'Item'
+* If global_allow is False, ask for parent container content_type
+* tests inside the generated package which also includes robot test.
+
+[Link to blog on this](https://medium.com/@k.akshay9721/coding-phase-has-started-bc480cd56bcb)
 
 ### Progress during Second Phase - <br>
+During this phase, I worked on a few small tasks like
+* `plonecli -V` command in plonecli.
+* few conditional tests for content_type in bobtemplates.plone.
+* custom filter in jinja environment for tests.
 
 ### Progress during Third Phase - <br>
 
