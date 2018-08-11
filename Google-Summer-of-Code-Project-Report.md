@@ -4,7 +4,7 @@ This page gives a detailed report on the "Command Line Plone Tools" project unde
 >[Blogs](https://medium.com/@k.akshay9721/) for a weekly break-up of my progress and core details on few of the improvements.
 
 ## About me: <br>
-I'm [Kumar Akshay](https://github.com/kakshay21), senior undergrad, studing Electronics and Telecommuniction at Shri G.S. Institute of Technology and Science, Indore.
+I'm [Kumar Akshay](https://github.com/kakshay21), senior undergrad, studing Electronics and Telecommuniction Engineering at Shri G.S. Institute of Technology and Science, Indore.
 
 ## Goal of the project: <br>
 This project is about improving plonecli and bobtemplates by adding sub-templates like view, viewlet, portlets as well as improving existing sub-templates. Also improving the current scenario of Internationalising packages, making plonecli more accessible by adding necessary commands. The scope of this project also includes increasing test coverage and working on fixing bugs which comes along the way.
