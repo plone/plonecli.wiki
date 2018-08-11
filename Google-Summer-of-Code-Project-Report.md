@@ -42,7 +42,7 @@ During this period, I worked on `content_type` subtemplate to have following imp
 * If global_allow is False, ask for parent container content_type
 * tests inside the generated package which also includes robot test.
 
-Then we made a release of these new features in [bobtemplates.plone v 3.3.0](https://github.com/plone/bobtemplates.plone/releases/tag/3.3.0)<br>
+Then we made a release of these new features in [bobtemplates.plone v3.3.0](https://github.com/plone/bobtemplates.plone/releases/tag/3.3.0)<br>
 [Blog on these features](https://medium.com/@k.akshay9721/new-release-of-bobtemplates-plone-ee178d6df49c).
 
 ### Progress during Second Phase - <br>
@@ -57,6 +57,13 @@ Then I began working on adding view subtemplate to bobtemplates.plone.<br>
 [Blog on these features](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
 
 ### Progress during Third Phase - <br>
+During this phase, I majorly worked on bobtemplates.plone
+* Continued work on view subtemplate.
+* Added viewlet subtemplate.
+
+Then we made a release of both [plonecli v0.2.1](https://github.com/plone/plonecli/releases/tag/0.2.1) and [bobtemplates.plone v3.4.1](https://github.com/plone/bobtemplates.plone/releases/tag/3.4.1)<br>
+Then I worked on adding portlet subtemplate.<br>
+
 
 
 ### Things that were planned but not finished during GSoC:
