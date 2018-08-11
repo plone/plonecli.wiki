@@ -42,16 +42,17 @@ During this period, I mainly worked on `content_type` subtemplate to have follow
 * If global_allow is False, ask for parent container content_type
 * tests inside the generated package which also includes robot test.
 >we made a release of these new features in [bobtemplates.plone v3.3.0](https://github.com/plone/bobtemplates.plone/releases/tag/3.3.0)<br>
+
 >[Blog on these features](https://medium.com/@k.akshay9721/new-release-of-bobtemplates-plone-ee178d6df49c).
 
 ### Progress during the second Phase - <br>
 During this phase, I worked on a variety of tasks from plonecli as well as bobtemplates.plone
-* `plonecli -V` command in plonecli.
-* few conditional tests for content_type in bobtemplates.plone.
-* custom filter in jinja environment for tests.
-* extends .gitignore and buildout.cfg in addon subtemplate.
+* Added `plonecli -V` command in plonecli.
+* Added few conditional tests for content_type in bobtemplates.plone.
+* Added custom filter in jinja environment for tests.
+* extended .gitignore and buildout.cfg in addon subtemplate.
 * worked on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html) as previous methods doesn't work in Windows.<br>
-* started to add view subtemplate to bobtemplates.plone.<br>
+* started to work on adding view subtemplate to bobtemplates.plone.<br>
 >[Blog on these features](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
 
 ### Progress during the third Phase - <br>
@@ -60,7 +61,7 @@ During this phase, I majorly worked on bobtemplates.plone
 * Added viewlet subtemplate.
 > we made a release of both [plonecli v0.2.1](https://github.com/plone/plonecli/releases/tag/0.2.1) and [bobtemplates.plone v3.4.1](https://github.com/plone/bobtemplates.plone/releases/tag/3.4.1)<br>
 * worked on adding portlet subtemplate.<br>
-* worked on fixing few bugs in plonecli which went unnoticed in the release
+* worked on fixing few bugs which went unnoticed in the release
     * ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables'<br>
     * UnicodeDecodeError on plonecli config
 * worked on adding test specific commands like `plonecli test -a`, `plonecli test -t`, `plonecli test -s ` or multiple combinations of these three.
