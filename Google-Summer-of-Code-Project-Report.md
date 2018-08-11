@@ -23,6 +23,7 @@ This project is about improving plonecli and bobtemplates by adding sub-template
 | Week V  | shift changes from buildout to addon | [#297](https://github.com/plone/bobtemplates.plone/pull/291) |
 | Week VI  | Add buildout script to create/update locales | [#304](https://github.com/plone/bobtemplates.plone/pull/304) |
 | Week VII-VIII | Add sub-template "view" to create views | [#299](https://github.com/plone/bobtemplates.plone/pull/299) |
+| Week IX | Add latest commands in README.md | [#18](https://github.com/plone/plonecli/pull/18) |
 | Week IX | Add a sub-template "viewlet" | [#281](https://github.com/plone/bobtemplates.plone/pull/307) |
 | Week X | Replace stringcase library by case_conversion library | [#312](https://github.com/plone/bobtemplates.plone/pull/312) |
 | Week X | Create portlet | [#308](https://github.com/plone/bobtemplates.plone/pull/308) |
