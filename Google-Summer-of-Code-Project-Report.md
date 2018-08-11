@@ -50,7 +50,7 @@ During this phase, I worked on few relatively smaller tasks like
 * custom filter in jinja environment for tests.
 * extends .gitignore and buildout.cfg in addon subtemplate.
 
-Then I started to work on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html) as previous methods doesn't work in Windows.<br>
+Then I worked on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html) as previous methods doesn't work in Windows.<br>
 Then I began working on adding view subtemplate to bobtemplates.plone.<br>
 [Blog on these features](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
 
