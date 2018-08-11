@@ -63,8 +63,11 @@ During this phase, I majorly worked on bobtemplates.plone
 
 Then we made a release of both [plonecli v0.2.1](https://github.com/plone/plonecli/releases/tag/0.2.1) and [bobtemplates.plone v3.4.1](https://github.com/plone/bobtemplates.plone/releases/tag/3.4.1)<br>
 Then I worked on adding portlet subtemplate.<br>
+Then we found few bugs in plonecli which went unnoticed in the release like
+* ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables'
+* UnicodeDecodeError on plonecli config
 
-
+I fixed these issues. Then I worked on adding test specific commands like `plonecli test -a`, `plonecli test -t`, `plonecli test -s ` or multiple combination of these three.
 
 ### Things that were planned but not finished during GSoC:
 * Write proper unit tests, aim for 100% unit test coverage <br>
