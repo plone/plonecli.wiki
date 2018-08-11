@@ -34,9 +34,9 @@ My proposal for GSoC 2018 was to implement/improve subtemplates for bobtemplates
 ### Community Bonding Period - <br>
 During this period, we mainly discussed the scope of the project and added doable tasks, arranged in order of difficulty/time involved, in the [Progress Board](https://github.com/orgs/plone/projects/2). 
 There was a little confusion in adding docker support to plonecli as the exact feature was not clear at that time. So we shifted that part of the project and added few other issues, as well as, removed those issues which were already fixed.<br>
-[Link to blog about this phase](https://medium.com/@k.akshay9721/coding-phase-has-started-bc480cd56bcb).
+[Link to the blog about this phase](https://medium.com/@k.akshay9721/coding-phase-has-started-bc480cd56bcb).
 
-### Progress during First Phase - <br>
+### Progress during the first Phase - <br>
 During this period, I worked on `content_type` subtemplate to have following improvements
 * hide filter options in FTI settings, when dexterity_type_base_class is 'Item'
 * If global_allow is False, ask for parent container content_type
@@ -45,8 +45,8 @@ During this period, I worked on `content_type` subtemplate to have following imp
 Then we made a release of these new features in [bobtemplates.plone v3.3.0](https://github.com/plone/bobtemplates.plone/releases/tag/3.3.0)<br>
 [Blog on these features](https://medium.com/@k.akshay9721/new-release-of-bobtemplates-plone-ee178d6df49c).
 
-### Progress during Second Phase - <br>
-During this phase, I worked on few relatively smaller tasks like
+### Progress during the second Phase - <br>
+During this phase, I worked on a few relatively smaller tasks like
 * `plonecli -V` command in plonecli.
 * few conditional tests for content_type in bobtemplates.plone.
 * custom filter in jinja environment for tests.
@@ -56,7 +56,7 @@ Then I worked on implementing a cross-platform script to add/update [locale](htt
 Then I began working on adding view subtemplate to bobtemplates.plone.<br>
 [Blog on these features](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
 
-### Progress during Third Phase - <br>
+### Progress during the third Phase - <br>
 During this phase, I majorly worked on bobtemplates.plone
 * Continued work on view subtemplate.
 * Added viewlet subtemplate.
@@ -67,11 +67,11 @@ Then we found few bugs in plonecli which went unnoticed in the release like
 * ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables'
 * UnicodeDecodeError on plonecli config
 
-I fixed these issues. Then I worked on adding test specific commands like `plonecli test -a`, `plonecli test -t`, `plonecli test -s ` or multiple combination of these three.
+I fixed these issues. Then I worked on adding test specific commands like `plonecli test -a`, `plonecli test -t`, `plonecli test -s ` or multiple combinations of these three.
 
 ### Things that were planned but not finished during GSoC:
 * Write proper unit tests, aim for 100% unit test coverage <br>
-Unit tests for all new features are already at 92% but there is some work required for other parts that was introduced before the GSoC period.
+Unit tests for all new features are already at 92% but there is some work required for other parts that were introduced before the GSoC period.
 
 ### Conclusion: <br>
 I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers in every possible way. I am really thankful to the Plone community for giving me this opportunity to work on this project.
