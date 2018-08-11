@@ -4,7 +4,7 @@ This page gives a detailed report on the "Command Line Plone Tools" project unde
 >[Blogs](https://medium.com/@k.akshay9721/) for a weekly break-up of my progress and core details on few of the improvements.
 
 ## About me: <br>
-I'm [Kumar Akshay](https://github.com/kakshay21) studing Electronics and Telecommuniction at Shri G.S. Institute of Technology and Science, Indore.
+I'm [Kumar Akshay](https://github.com/kakshay21), senior undergrad, studing Electronics and Telecommuniction at Shri G.S. Institute of Technology and Science, Indore.
 
 ## Goal of the project: <br>
 My proposal for GSoC 2018 was to implement/improve subtemplates for bobtemplates.plone and improve plonecli.
@@ -31,12 +31,12 @@ My proposal for GSoC 2018 was to implement/improve subtemplates for bobtemplates
 | Week XI | UnicodeDecodeError on plonecli config  | [#35](https://github.com/plone/plonecli/pull/35) |
 | Week XII | Write proper unit tests, aim for 100% unit test coverage | -- |-
 ## Work done in different GSoC Phases
-### Community Bonding Period - <br>
+### Community Bonding Period
 During this period, we mainly discussed the scope of the project and added doable tasks, arranged in order of difficulty/time involved, in the [Progress Board](https://github.com/orgs/plone/projects/2). 
 There was a little confusion in adding docker support to plonecli as the exact feature was not clear at that time. So we shifted that part of the project and added few other issues, as well as, removed those issues which were already fixed.<br>
 >[Link to the blog about this phase](https://medium.com/@k.akshay9721/coding-phase-has-started-bc480cd56bcb).
 
-### Progress during the first Phase - <br>
+### First Evaluation Phase
 During this period, I mainly worked on `content_type` subtemplate to have following improvements
 * hide filter options in FTI settings, when dexterity_type_base_class is 'Item'
 * If global_allow is False, ask for parent container content_type
@@ -45,7 +45,7 @@ During this period, I mainly worked on `content_type` subtemplate to have follow
 
 >[Blog on these features](https://medium.com/@k.akshay9721/new-release-of-bobtemplates-plone-ee178d6df49c).
 
-### Progress during the second Phase - <br>
+### Second Evaluation Phase
 During this phase, I worked on a variety of tasks from plonecli as well as bobtemplates.plone
 * Added `plonecli -V` command in plonecli.
 * Added few conditional tests for content_type in bobtemplates.plone.
@@ -55,7 +55,7 @@ During this phase, I worked on a variety of tasks from plonecli as well as bobte
 * started to work on adding view subtemplate to bobtemplates.plone.<br>
 >[Blog on these features](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
 
-### Progress during the third Phase - <br>
+### Third Evaluation Phase
 During this phase, I majorly worked on bobtemplates.plone
 * Continued work on view subtemplate.
 * Added viewlet subtemplate.
