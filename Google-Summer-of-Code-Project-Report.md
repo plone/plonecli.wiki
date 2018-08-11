@@ -31,9 +31,8 @@ My proposal for GSoC 2018 was to implement/improve subtemplates for bobtemplates
 
 ### Community Bonding Period - <br>
 During this period, we mainly discussed the scope of the project and added doable tasks, arranged in order of difficulty/time involved, in the [Progress Board](https://github.com/orgs/plone/projects/2). 
-There was a little confusion in adding docker support to plonecli as the exact feature was not clear at that time. So we shifted that part of the project and added few other issues, as well as, removed those issues which were already fixed.
-
-[Link to blog on this](https://medium.com/@k.akshay9721/coding-phase-has-started-bc480cd56bcb)
+There was a little confusion in adding docker support to plonecli as the exact feature was not clear at that time. So we shifted that part of the project and added few other issues, as well as, removed those issues which were already fixed.<br>
+[Link to blog about this phase](https://medium.com/@k.akshay9721/coding-phase-has-started-bc480cd56bcb).
 
 ### Progress during First Phase - <br>
 During this period, I worked on `content_type` subtemplate to have following improvements
@@ -41,18 +40,22 @@ During this period, I worked on `content_type` subtemplate to have following imp
 * If global_allow is False, ask for parent container content_type
 * tests inside the generated package which also includes robot test.
 
-Then we made a release of these new features in [bobtemplates.plone v 3.3.0](https://github.com/plone/bobtemplates.plone/releases/tag/3.3.0)
-
-Detailed information of the features from [the blog](https://medium.com/@k.akshay9721/new-release-of-bobtemplates-plone-ee178d6df49c).
+Then we made a release of these new features in [bobtemplates.plone v 3.3.0](https://github.com/plone/bobtemplates.plone/releases/tag/3.3.0)<br>
+Detailed information on the features from [my blog](https://medium.com/@k.akshay9721/new-release-of-bobtemplates-plone-ee178d6df49c).
 
 ### Progress during Second Phase - <br>
-During this phase, I worked on a few small tasks like
+During this phase, I worked on few relatively smaller tasks like
 * `plonecli -V` command in plonecli.
 * few conditional tests for content_type in bobtemplates.plone.
 * custom filter in jinja environment for tests.
-Then I started to work on implementing a cross platform way to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html).
+* extends .gitignore and buildout.cfg in addon subtemplate.
+
+Then I started to work on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html) as previous methods doesn't work in Windows.<br>
+Then I began working on adding view subtemplate to bobtemplates.plone.<br>
+[Progress report](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
 
 ### Progress during Third Phase - <br>
+
 
 ### Things that were planned but not finished during GSoC:
 * Write proper unit tests, aim for 100% unit test coverage <br>
