@@ -4,7 +4,7 @@ This page gives a detailed report on the "Command Line Plone Tools" project unde
 >[Blogs](https://medium.com/@k.akshay9721/) for a weekly break-up of my progress and core details on few of the improvements.
 
 ## About me: <br>
-I'm [Kumar Akshay](https://github.com/kakshay21), senior undergrad, studing Electronics and Telecommuniction Engineering at Shri G.S. Institute of Technology and Science, Indore.
+I'm [Kumar Akshay](https://github.com/kakshay21), senior undergrad, studying Electronics and Telecommunication Engineering at Shri G.S. Institute of Technology and Science, India.
 
 ## Goal of the project: <br>
 This project is about improving plonecli and bobtemplates by adding sub-templates like view, viewlet, portlets as well as improving existing sub-templates. Also improving the current scenario of Internationalising packages, making plonecli more accessible by adding necessary commands. The scope of this project also includes increasing test coverage and working on fixing bugs which comes along the way.
@@ -37,7 +37,7 @@ There was a little confusion in adding docker support to plonecli as the exact f
 >[Link to the blog about this phase](https://medium.com/@k.akshay9721/coding-phase-has-started-bc480cd56bcb).
 
 ### First Evaluation Phase
-During this period, I mainly worked on `content_type` subtemplate to have following improvements
+During this period, I mainly worked on `content_type` subtemplate to have the following improvements
 * hide filter options in FTI settings, when dexterity_type_base_class is 'Item'
 * If global_allow is False, ask for parent container content_type
 * tests inside the generated package which also includes robot test.
