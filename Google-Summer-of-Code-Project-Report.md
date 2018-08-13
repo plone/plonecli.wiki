@@ -65,7 +65,7 @@ During this phase, I majorly worked on bobtemplates.plone
     * ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables'<br>
     * UnicodeDecodeError on plonecli config
 * worked on adding test specific commands like `plonecli test -a`, `plonecli test -t`, `plonecli test -s ` or multiple combinations of these three.
-
+> we made a release of [bobtemplates.plone v3.4.2](https://github.com/plone/bobtemplates.plone/releases/tag/3.4.2)
 ### Things that were planned but not finished during GSoC:
 * write proper unit tests, aim for 100% unit test coverage <br>
 Unit tests for all new features are already at 92% but there is some work required for other parts that were introduced before the GSoC period.
