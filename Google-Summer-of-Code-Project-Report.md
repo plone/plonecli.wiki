@@ -38,7 +38,7 @@ There was a little confusion in adding docker support to plonecli as the exact f
 
 ### First Evaluation Phase
 During this period, I mainly worked on `content_type` subtemplate to have the following improvements
-* hide filter options in FTI settings, when dexterity_type_base_class is 'Item'
+* Hide filter options in FTI settings, when dexterity_type_base_class is 'Item'
 * If global_allow is False, ask for parent container content_type
 * Improved the generated tests by making the generation process more intelligent and robust.
 >we made a release of these new features in [bobtemplates.plone v3.3.0](https://github.com/plone/bobtemplates.plone/releases/tag/3.3.0)<br>
@@ -47,11 +47,15 @@ During this period, I mainly worked on `content_type` subtemplate to have the fo
 
 ### Second Evaluation Phase
 During this phase, I worked on a variety of tasks from plonecli as well as bobtemplates.plone
-* Added `plonecli -V` command in plonecli.
-* Added few conditional tests for content_type in bobtemplates.plone.
-* Added custom filter in jinja environment for tests.
-* extended .gitignore and buildout.cfg in addon subtemplate.
-* worked on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html) as previous methods doesn't work in Windows.<br>
+* Added `plonecli -V` command in plonecli to show plonecli and bobtemplates.plone version.
+* Added few conditional tests for `content_type` in bobtemplates.plone.<br>
+Thus increased the skeleton tests coverage for `content_type`.
+* Added custom filter in jinja environment for tests.<br>
+This feature added flexibility in skeleton tests for range of user inputs (True, 1,y, n, 0).
+* extended .gitignore and buildout.cfg in addon subtemplate.<br>
+
+* worked on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html).<br>
+This feature automate the developer workflow to create or update locale. And this also works on Windows. 
 * started to work on adding view subtemplate to bobtemplates.plone.<br>
 >[Blog on these features](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
 
@@ -61,14 +65,19 @@ During this phase, I majorly worked on bobtemplates.plone
 * Added viewlet subtemplate.
 > we made a release of both [plonecli v0.2.1](https://github.com/plone/plonecli/releases/tag/0.2.1) and [bobtemplates.plone v3.4.1](https://github.com/plone/bobtemplates.plone/releases/tag/3.4.1)<br>
 * worked on adding portlet subtemplate.<br>
+Added a simple portlet which takes in city, country code and presents weather report of that city from yahoo API. 
 * worked on fixing few bugs which went unnoticed in the release
     * ConfigParser.NoOptionError: No option 'package.git.init' in section: 'variables'<br>
+     added a fix to preserve user commented settings along with the fix of above error.
     * UnicodeDecodeError on plonecli config
 * worked on adding test specific commands like `plonecli test -a`, `plonecli test -t`, `plonecli test -s ` or multiple combinations of these three.
 > we made a release of [bobtemplates.plone v3.4.2](https://github.com/plone/bobtemplates.plone/releases/tag/3.4.2)
 ### Things that were planned but not finished during GSoC:
 * write proper unit tests, aim for 100% unit test coverage <br>
 Unit tests for all new features are already at 92% but there is some work required for other parts that were introduced before the GSoC period.
+>Overall there is 2% rise in unit test coverage.<br>
+>100% tests coverage in the generated package.<br>
+>Also there is significance improvements in skeleton test coverage.
 
 ### Conclusion: <br>
 I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers in every possible way. I am also thankful to the Plone community for giving me this opportunity to work on this project.
