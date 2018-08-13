@@ -71,7 +71,7 @@ During this phase, I majorly worked on bobtemplates.plone
 Unit tests for all new features are already at 92% but there is some work required for other parts that were introduced before the GSoC period.
 
 ### Conclusion: <br>
-I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers in every possible way. I am really thankful to the Plone community for giving me this opportunity to work on this project.
+I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers in every possible way. I am also thankful to the Plone community for giving me this opportunity to work on this project.
 
 ### References: <br>
 Daily LogBook : https://github.com/plone/plonecli/wiki/Logbook <br>
