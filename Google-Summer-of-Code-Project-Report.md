@@ -40,7 +40,7 @@ There was a little confusion in adding docker support to plonecli as the exact f
 During this period, I mainly worked on `content_type` subtemplate to have the following improvements
 * hide filter options in FTI settings, when dexterity_type_base_class is 'Item'
 * If global_allow is False, ask for parent container content_type
-* tests inside the generated package which also includes robot test.
+* Improved the generated tests by making the generation process more intelligent and robust.
 >we made a release of these new features in [bobtemplates.plone v3.3.0](https://github.com/plone/bobtemplates.plone/releases/tag/3.3.0)<br>
 
 >[Blog on these features](https://medium.com/@k.akshay9721/new-release-of-bobtemplates-plone-ee178d6df49c).
