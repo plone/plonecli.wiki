@@ -58,8 +58,7 @@ Available packages:
 Thus increased the skeleton tests coverage for `content_type`.
 * Added custom filter in jinja environment for tests.<br>
 This feature added flexibility in skeleton tests for range of user inputs (True, 1,y, n, 0).
-* extended .gitignore and buildout.cfg in addon subtemplate.<br>
-
+* extended .gitignore and buildout.cfg in addon subtemplate.
 * worked on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html).<br>
 This feature automate the developer workflow to create or update locale.
 
