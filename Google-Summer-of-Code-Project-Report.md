@@ -61,9 +61,9 @@ This feature added flexibility in skeleton tests for range of user inputs (True,
 * extended .gitignore and buildout.cfg in addon subtemplate.
 * worked on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html).<br>
 This feature ease the developer workflow to create or update locale.<br>
-For instance to add locale for german language, move to locales folder and run these commands - <br>
+For instance to add locale for german language, run these commands - <br>
     ```
-    $ mkdir de
+    $ mkdir src/collective/todo/locales/de
     $ ./bin/update_locale
     ```
 * started to work on adding view subtemplate to bobtemplates.plone.<br>
