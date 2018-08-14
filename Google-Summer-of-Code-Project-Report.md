@@ -33,7 +33,7 @@ This project is about improving plonecli and bobtemplates.plone by adding sub-te
 ## Work Progress during different GSoC Phases
 ### Community Bonding Period
 During this period, we mainly discussed the scope of the project and added doable tasks, arranged in order of difficulty/time involved, in the [Progress Board](https://github.com/orgs/plone/projects/2). 
-There was a little confusion in adding docker support to plonecli as the exact feature was not clear at that time. So we shifted that part of the project and added few other issues, as well as, removed those issues which were already fixed.<br>
+I learned more about Plone development, existing subtemplates in bobtemplates.plone.
 >[Link to the blog about this phase](https://medium.com/@k.akshay9721/coding-phase-has-started-bc480cd56bcb).
 
 ### First Evaluation Phase
@@ -47,7 +47,13 @@ During this period, I mainly worked on `content_type` subtemplate to have the fo
 
 ### Second Evaluation Phase
 During this phase, I worked on a variety of tasks from plonecli as well as bobtemplates.plone
-* Added `plonecli -V` command in plonecli to show plonecli and bobtemplates.plone version.
+* Added `plonecli -V` command in plonecli.
+```
+$ plonecli -V
+Available packages:
+   plonecli : 0.2.2
+   bobtemplates.plone: 3.4.2
+```
 * Added few conditional tests for `content_type` in bobtemplates.plone.<br>
 Thus increased the skeleton tests coverage for `content_type`.
 * Added custom filter in jinja environment for tests.<br>
