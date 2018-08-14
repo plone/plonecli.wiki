@@ -71,13 +71,13 @@ Added a simple portlet which takes in city, country code and presents weather re
      added a fix to preserve user commented settings along with the fix of above error.
     * UnicodeDecodeError on plonecli config
 * worked on adding test specific commands like `plonecli test -a`, `plonecli test -t`, `plonecli test -s ` or multiple combinations of these three.
-> we made a release of [bobtemplates.plone v3.4.2](https://github.com/plone/bobtemplates.plone/releases/tag/3.4.2)
+> we made a release of [plonecli v0.2.2](https://github.com/plone/plonecli/releases/tag/0.2.2) and [bobtemplates.plone v3.4.2](https://github.com/plone/bobtemplates.plone/releases/tag/3.4.2)
 ### Things that were planned but not finished during GSoC:
 * write proper unit tests, aim for 100% unit test coverage <br>
 Unit tests for all new features are already at 92% but there is some work required for other parts that were introduced before the GSoC period.
->Overall there is 2% rise in unit test coverage.<br>
+>Overall there is 6.66% rise in in unit test coverage in plonecli and 2% rise in bobtemplates.plone.<br>
 >100% tests coverage in the generated package.<br>
->Also there is significance improvements in skeleton test coverage.
+>Also there is significance improvements in skeleton test coverage in both of the packages.
 
 ### Conclusion: <br>
 I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers in every possible way. I am also thankful to the Plone community for giving me this opportunity to work on this project.
