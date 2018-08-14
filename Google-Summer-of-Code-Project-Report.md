@@ -81,9 +81,10 @@ Added a simple portlet which takes in city, country code and presents weather re
 ### Things that were planned but not finished during GSoC:
 * write proper unit tests, aim for 100% unit test coverage <br>
 Unit tests for all new features are already at 92% but there is some work required for other parts that were introduced before the GSoC period.
->Overall there is 6.66% rise in unit test coverage in plonecli and 2% rise in bobtemplates.plone.<br>
->100% tests coverage in the generated package.<br>
->Also there are significant improvements in skeleton test coverage in both of the packages.
+> Overall there is 6.66% rise in unit test coverage in plonecli.<br>
+> 2% rise in unittest test coverage in bobtemplates.plone.<br>
+> 100% tests coverage in the generated package.<br>
+> Also there are significant improvements in skeleton test coverage in both of the packages.
 
 ### Conclusion: <br>
 I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers in every possible way. I am also thankful to the Plone community for giving me this opportunity to work on this project.
