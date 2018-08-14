@@ -7,7 +7,7 @@ This page gives a detailed report on the "Command Line Plone Tools" project unde
 I'm [Kumar Akshay](https://github.com/kakshay21), senior undergrad, studying Electronics and Telecommunication Engineering at Shri G.S. Institute of Technology and Science, India.
 
 ## Goal of the project: <br>
-This project is about improving plonecli and bobtemplates.plone by adding sub-templates like view, viewlet, portlets as well as improving existing sub-templates. Also improving the current scenario of Internationalising packages, making plonecli more accessible by adding necessary commands. The scope of this project also includes increasing test coverage and working on fixing bugs which comes along the way.
+This project is about improving plonecli and bobtemplates.plone by adding sub-templates like view, viewlet, portlets as well as improving existing sub-templates. Also improving the current scenario of creating/updating the localization of packages, making plonecli more accessible by adding useful commands. The scope of this project also includes increasing test coverage and working on fixing bugs which comes along the way.
 
 ## Weekly breakdown of tasks
 | Week # | Issues/Features/Bug Fixes | PR Links |
@@ -61,7 +61,8 @@ This feature added flexibility in skeleton tests for range of user inputs (True,
 * extended .gitignore and buildout.cfg in addon subtemplate.<br>
 
 * worked on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html).<br>
-This feature automate the developer workflow to create or update locale. And this also works on Windows. 
+This feature automate the developer workflow to create or update locale.
+
 * started to work on adding view subtemplate to bobtemplates.plone.<br>
 >[Blog on these features](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
 
@@ -81,9 +82,9 @@ Added a simple portlet which takes in city, country code and presents weather re
 ### Things that were planned but not finished during GSoC:
 * write proper unit tests, aim for 100% unit test coverage <br>
 Unit tests for all new features are already at 92% but there is some work required for other parts that were introduced before the GSoC period.
->Overall there is 6.66% rise in in unit test coverage in plonecli and 2% rise in bobtemplates.plone.<br>
+>Overall there is 6.66% rise in unit test coverage in plonecli and 2% rise in bobtemplates.plone.<br>
 >100% tests coverage in the generated package.<br>
->Also there is significance improvements in skeleton test coverage in both of the packages.
+>Also there are significant improvements in skeleton test coverage in both of the packages.
 
 ### Conclusion: <br>
 I am grateful to work with my mentors Maik Derstappen, Encolpe Degoute and Alexander Loechel for this project. They helped me throughout summers in every possible way. I am also thankful to the Plone community for giving me this opportunity to work on this project.
