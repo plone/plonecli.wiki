@@ -7,7 +7,7 @@ This page gives a detailed report on the "Command Line Plone Tools" project unde
 I'm [Kumar Akshay](https://github.com/kakshay21), senior undergrad, studying Electronics and Telecommunication Engineering at Shri G.S. Institute of Technology and Science, India.
 
 ## Goal of the project: <br>
-This project is about improving plonecli and bobtemplates.plone by adding sub-templates like view, viewlet, portlets as well as improving existing sub-templates. Also improving the current scenario of creating/updating the localization of packages, making plonecli more accessible by adding useful commands. The scope of this project also includes increasing test coverage and working on fixing bugs which comes along the way.
+This project is about improving plonecli and bobtemplates.plone by adding sub-templates like view, viewlet, portlets as well as improving existing sub-templates. Also improving the current scenario of creating/updating the locale of packages, making plonecli more accessible by adding useful commands. The scope of this project also includes increasing test coverage and working on fixing bugs which comes along the way.
 
 ## Weekly breakdown of tasks
 | Week # | Issues/Features/Bug Fixes | PR Links |
@@ -48,20 +48,24 @@ During this period, I mainly worked on `content_type` subtemplate to have the fo
 ### Second Evaluation Phase
 During this phase, I worked on a variety of tasks from plonecli as well as bobtemplates.plone
 * Added `plonecli -V` command in plonecli.
-```
-$ plonecli -V
-Available packages:
-   plonecli : 0.2.2
-   bobtemplates.plone: 3.4.2
-```
+   ```
+   $ plonecli -V
+   Available packages:
+      plonecli : 0.2.2
+      bobtemplates.plone: 3.4.2
+   ```
 * Added few conditional tests for `content_type` in bobtemplates.plone.<br>
 Thus increased the skeleton tests coverage for `content_type`.
 * Added custom filter in jinja environment for tests.<br>
 This feature added flexibility in skeleton tests for range of user inputs (True, 1,y, n, 0).
 * extended .gitignore and buildout.cfg in addon subtemplate.
 * worked on implementing a cross-platform script to add/update [locale](https://docs.plone.org/develop/plone/i18n/index.html).<br>
-This feature automate the developer workflow to create or update locale.
-
+This feature ease the developer workflow to create or update locale.<br>
+For instance to add locale for german language, move to locales folder and run these commands - <br>
+    ```
+    $ mkdir de
+    $ ./bin/update_locale
+    ```
 * started to work on adding view subtemplate to bobtemplates.plone.<br>
 >[Blog on these features](https://medium.com/@k.akshay9721/long-time-no-see-915d2826ab26)
 
